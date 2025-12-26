@@ -1,0 +1,40 @@
+документация:
+
+    создание плагина
+    https://developer.wordpress.org/plugins/plugin-basics/#getting-started
+
+    создание таблиц
+    https://developer.wordpress.org/plugins/creating-tables-with-plugins/
+
+конец документации
+
+
+канал с теорией
+https://www.youtube.com/@WebupblogRu/videos
+
+1: создание плагина
+
+2: Лучшие практики
+https://rutube.ru/video/f0ce011047cbbbafe082e00971e130f9/
+3: 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+включены флаги дебага по пути 
+/var/www/html/wordpress/wp-config.php

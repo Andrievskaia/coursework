@@ -1,0 +1,1338 @@
+# Copyright (C) 2025 TheMagnifico52
+# This file is distributed under the GNU General Public License v3.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: Flower Delivery Shop 0.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/flower-delivery-shop\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-04-10T18:20:17+05:30\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: flower-delivery-shop\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Flower Delivery Shop"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://www.themagnifico.net/products/free-flower-wordpress-theme/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "A WordPress theme for florists and flower lovers alike, Flower Delivery Shop is sophisticated and elegant. From exquisite floral decorations to stunning flower arrangements, this theme is adaptable enough to suit all facets of floral design. Customers may easily browse and purchase from a large assortment of flower varieties, such as roses, tulips, and lilies, thanks to the Flower Delivery Shop WordPress Theme's user-friendly interface and responsive build. Every occasion can be perfectly suited by the floral design available for users, be it weddings, bouquets, or seasonal arrangements. Full florist services, such as flower delivery, preservation, and cultivation, are also included in the theme. Florists can demonstrate their proficiency in the biology, anatomy, and color of flowers while providing clients with insightful advice. Customers can also enjoy convenience and flexibility with the Flower Delivery Shop WordPress Theme, which supports online flower ordering and subscription services. It is simple for customers to select the ideal arrangement to convey their feelings, from sympathy flowers to corporate flower services. For florists wishing to build a strong online presence, the Flower Delivery Shop WordPress Theme is the ideal option thanks to its sophisticated design and feature-rich functionality. By providing customizable branding and promotion options, users can present their floral designs and services in an attractive and captivating manner."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "TheMagnifico52"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.themagnifico.net/"
+msgstr ""
+
+#: 404.php:16
+msgid "Oops! That page can&rsquo;t be found."
+msgstr ""
+
+#: 404.php:19
+msgid "It looks like nothing was found at this location. Maybe try one of the links below or a search?"
+msgstr ""
+
+#. translators: %s: post title
+#: comments.php:32
+msgid "One thought on &ldquo;%s&rdquo;"
+msgstr ""
+
+#. translators: 1: number of comments, 2: post title
+#: comments.php:37
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:53
+#: comments.php:67
+msgid "Comment navigation"
+msgstr ""
+
+#: comments.php:55
+#: comments.php:69
+msgid "Older Comments"
+msgstr ""
+
+#: comments.php:56
+#: comments.php:70
+msgid "Newer Comments"
+msgstr ""
+
+#: comments.php:80
+msgid "Comments are closed."
+msgstr ""
+
+#. translators: %s: CMS name, i.e. WordPress.
+#: footer.php:56
+msgid "Proudly powered by %s"
+msgstr ""
+
+#. translators: 1: Theme name,
+#: footer.php:65
+msgid " %1$s "
+msgstr ""
+
+#. translators: 1: Theme author.
+#: footer.php:70
+msgid "by %1$s."
+msgstr ""
+
+#: footer.php:79
+msgid "TOP"
+msgstr ""
+
+#: functions.php:40
+msgid "Primary"
+msgstr ""
+
+#: functions.php:83
+msgid "Sidebar"
+msgstr ""
+
+#: functions.php:85
+msgid "Add widgets here."
+msgstr ""
+
+#: functions.php:93
+msgid "Footer Column 1"
+msgstr ""
+
+#: functions.php:103
+msgid "Footer Column 2"
+msgstr ""
+
+#: functions.php:113
+msgid "Footer Column 3"
+msgstr ""
+
+#: functions.php:382
+msgid "https://wordpress.org/support/theme/flower-delivery-shop/"
+msgstr ""
+
+#: functions.php:385
+msgid "https://wordpress.org/support/theme/flower-delivery-shop/reviews/"
+msgstr ""
+
+#: functions.php:388
+msgid "https://demo.themagnifico.net/flower-delivery-shop/"
+msgstr ""
+
+#: functions.php:391
+msgid "https://www.themagnifico.net/products/flower-shop-wordpress-theme/"
+msgstr ""
+
+#: functions.php:394
+msgid "https://demo.themagnifico.net/eard/wathiqa/flower-delivery-shop-pro-doc/"
+msgstr ""
+
+#: functions.php:397
+msgid "https://demo.themagnifico.net/eard/wathiqa/flower-delivery-shop-free-doc/"
+msgstr ""
+
+#: functions.php:405
+msgid "Theme Options"
+msgstr ""
+
+#: functions.php:405
+msgid " Theme Options"
+msgstr ""
+
+#: functions.php:415
+msgid "Welcome To "
+msgstr ""
+
+#: functions.php:420
+#: functions.php:423
+msgid "Contact Support"
+msgstr ""
+
+#: functions.php:421
+msgid "Thank you for trying Flower Delivery Shop , feel free to contact us for any support regarding our theme."
+msgstr ""
+
+#: functions.php:429
+msgid "Checkout Premium"
+msgstr ""
+
+#: functions.php:430
+msgid "Our premium theme comes with extended features like demo content import , responsive layouts etc."
+msgstr ""
+
+#: functions.php:432
+msgid "Get Premium"
+msgstr ""
+
+#: functions.php:438
+#: functions.php:441
+msgid "Review"
+msgstr ""
+
+#: functions.php:439
+msgid "If You love Flower Delivery Shop theme then we would appreciate your review about our theme."
+msgstr ""
+
+#: functions.php:447
+msgid "Free Documentation"
+msgstr ""
+
+#: functions.php:448
+msgid "Our guide is available if you require any help configuring and setting up the theme. Easy and quick way to setup the theme."
+msgstr ""
+
+#: functions.php:450
+msgid "FREE DOCUMENTATION"
+msgstr ""
+
+#: functions.php:458
+msgid "Free Vs Premium"
+msgstr ""
+
+#: functions.php:461
+msgid "Checkout Documentation"
+msgstr ""
+
+#: functions.php:464
+msgid "View Theme Demo"
+msgstr ""
+
+#: functions.php:472
+msgid "Theme Feature"
+msgstr ""
+
+#: functions.php:473
+msgid "Basic Version"
+msgstr ""
+
+#: functions.php:474
+msgid "Premium Version"
+msgstr ""
+
+#: functions.php:480
+msgid "Header Background Color"
+msgstr ""
+
+#: functions.php:485
+msgid "Custom Navigation Logo Or Text"
+msgstr ""
+
+#: functions.php:490
+msgid "Hide Logo Text"
+msgstr ""
+
+#: functions.php:496
+msgid "Premium Support"
+msgstr ""
+
+#: functions.php:501
+msgid "Fully SEO Optimized"
+msgstr ""
+
+#: functions.php:506
+msgid "Recent Posts Widget"
+msgstr ""
+
+#: functions.php:512
+msgid "Easy Google Fonts"
+msgstr ""
+
+#: functions.php:517
+msgid "Pagespeed Plugin"
+msgstr ""
+
+#: functions.php:522
+msgid "Only Show Header Image On Front Page"
+msgstr ""
+
+#: functions.php:527
+msgid "Show Header Everywhere"
+msgstr ""
+
+#: functions.php:532
+msgid "Custom Text On Header Image"
+msgstr ""
+
+#: functions.php:537
+msgid "Full Width (Hide Sidebar)"
+msgstr ""
+
+#: functions.php:542
+msgid "Only Show Upper Widgets On Front Page"
+msgstr ""
+
+#: functions.php:547
+msgid "Replace Copyright Text"
+msgstr ""
+
+#: functions.php:552
+msgid "Customize Upper Widgets Colors"
+msgstr ""
+
+#: functions.php:557
+msgid "Customize Navigation Color"
+msgstr ""
+
+#: functions.php:562
+msgid "Customize Post/Page Color"
+msgstr ""
+
+#: functions.php:567
+msgid "Customize Blog Feed Color"
+msgstr ""
+
+#: functions.php:572
+msgid "Customize Footer Color"
+msgstr ""
+
+#: functions.php:577
+msgid "Customize Sidebar Color"
+msgstr ""
+
+#: functions.php:582
+msgid "Customize Background Color"
+msgstr ""
+
+#: functions.php:587
+msgid "Importable Demo Content\t"
+msgstr ""
+
+#: functions.php:595
+msgid "Go Premium"
+msgstr ""
+
+#: functions.php:623
+msgid "Thank You For Choosing "
+msgstr ""
+
+#: functions.php:624
+msgid "Get Started With Theme By Clicking On Getting Started."
+msgstr ""
+
+#: functions.php:625
+msgid "Get started"
+msgstr ""
+
+#: functions.php:626
+msgid "Documentation"
+msgstr ""
+
+#: functions.php:629
+msgid "View Demo"
+msgstr ""
+
+#: header.php:41
+msgid "Skip to content"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:334
+msgid "Install Required Plugins"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:335
+msgid "Install Plugins"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: inc/class-tgm-plugin-activation.php:337
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: inc/class-tgm-plugin-activation.php:339
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:340
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#. translators: 1: plugin name(s).
+#: inc/class-tgm-plugin-activation.php:341
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/class-tgm-plugin-activation.php:347
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/class-tgm-plugin-activation.php:353
+msgid "The following plugin needs to be updated to its latest version to ensure maximum compatibility with this theme: %1$s."
+msgid_plural "The following plugins need to be updated to their latest version to ensure maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/class-tgm-plugin-activation.php:359
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/class-tgm-plugin-activation.php:365
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/class-tgm-plugin-activation.php:371
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-tgm-plugin-activation.php:377
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-tgm-plugin-activation.php:382
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-tgm-plugin-activation.php:387
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-tgm-plugin-activation.php:392
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:393
+#: inc/class-tgm-plugin-activation.php:920
+#: inc/class-tgm-plugin-activation.php:2626
+#: inc/class-tgm-plugin-activation.php:3673
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:394
+#: inc/class-tgm-plugin-activation.php:3252
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:395
+#: inc/class-tgm-plugin-activation.php:3045
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name.
+#: inc/class-tgm-plugin-activation.php:397
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/class-tgm-plugin-activation.php:399
+msgid "Plugin not activated. A higher version of %s is needed for this theme. Please update the plugin."
+msgstr ""
+
+#. translators: 1: dashboard link.
+#: inc/class-tgm-plugin-activation.php:401
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:402
+msgid "Dismiss this notice"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:403
+msgid "There are one or more required or recommended plugins to install, update or activate."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:404
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:607
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:608
+msgid "Update Required"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:725
+msgid "Set the parent_slug config variable instead."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1027
+msgid "The remote plugin package does not contain a folder with the desired slug and renaming did not work."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1027
+#: inc/class-tgm-plugin-activation.php:1030
+msgid "Please contact the plugin provider and ask them to package their plugin according to the WordPress guidelines."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1030
+msgid "The remote plugin package consists of more than one file, but the files are not packaged in a folder."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1214
+#: inc/class-tgm-plugin-activation.php:3041
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
+#. translators: %s: version number
+#: inc/class-tgm-plugin-activation.php:2075
+msgid "TGMPA v%s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2366
+msgid "Required"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2369
+msgid "Recommended"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2385
+msgid "WordPress Repository"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2388
+msgid "External Source"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2391
+msgid "Pre-Packaged"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2408
+msgid "Not Installed"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2412
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2414
+msgid "Active"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2420
+msgid "Required Update not Available"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2423
+msgid "Requires Update"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2426
+msgid "Update recommended"
+msgstr ""
+
+#. translators: 1: install status, 2: update status
+#: inc/class-tgm-plugin-activation.php:2435
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#. translators: 1: number of plugins.
+#: inc/class-tgm-plugin-activation.php:2481
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/class-tgm-plugin-activation.php:2485
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/class-tgm-plugin-activation.php:2489
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/class-tgm-plugin-activation.php:2493
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-tgm-plugin-activation.php:2575
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2583
+msgid "Installed version:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2591
+msgid "Minimum required version:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2603
+msgid "Available version:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2626
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2640
+msgid "Plugin"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2641
+msgid "Source"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2642
+msgid "Type"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2646
+msgid "Version"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2647
+msgid "Status"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/class-tgm-plugin-activation.php:2696
+msgid "Install %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/class-tgm-plugin-activation.php:2701
+msgid "Update %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/class-tgm-plugin-activation.php:2707
+msgid "Activate %2$s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2777
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2810
+msgid "Install"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2816
+msgid "Update"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2819
+msgid "Activate"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2850
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2852
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2893
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2895
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3001
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3027
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3251
+msgid "Plugin activation failed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/class-tgm-plugin-activation.php:3591
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#. translators: 1: plugin name, 2: error message.
+#: inc/class-tgm-plugin-activation.php:3594
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/class-tgm-plugin-activation.php:3596
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3600
+msgid "The installation and activation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/class-tgm-plugin-activation.php:3602
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/class-tgm-plugin-activation.php:3602
+#: inc/class-tgm-plugin-activation.php:3610
+msgid "Show Details"
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/class-tgm-plugin-activation.php:3602
+#: inc/class-tgm-plugin-activation.php:3610
+msgid "Hide Details"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3603
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/class-tgm-plugin-activation.php:3605
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3608
+msgid "The installation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/class-tgm-plugin-activation.php:3610
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3611
+msgid "All installations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/class-tgm-plugin-activation.php:3613
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/customizer.php:14
+msgid "Flower Delivery Shop Pro"
+msgstr ""
+
+#: inc/customizer.php:17
+msgid "Buy Flower Delivery Shop Pro"
+msgstr ""
+
+#: inc/customizer.php:30
+msgid "GET PREMIUM"
+msgstr ""
+
+#: inc/customizer.php:92
+msgid "Enable Disable Title"
+msgstr ""
+
+#: inc/customizer.php:103
+msgid "Enable Disable Tagline"
+msgstr ""
+
+#: inc/customizer.php:115
+msgid "Logo Width"
+msgstr ""
+
+#: inc/customizer.php:122
+msgid "Global Color Settings"
+msgstr ""
+
+#: inc/customizer.php:131
+msgid "Change the global color of the theme in one click."
+msgstr ""
+
+#: inc/customizer.php:138
+msgid "General Settings"
+msgstr ""
+
+#: inc/customizer.php:151
+msgid "Full Width"
+msgstr ""
+
+#: inc/customizer.php:152
+msgid "Wide Width"
+msgstr ""
+
+#: inc/customizer.php:153
+msgid "Boxed Width"
+msgstr ""
+
+#: inc/customizer.php:164
+msgid "Uppercase"
+msgstr ""
+
+#: inc/customizer.php:165
+msgid "Capitalize"
+msgstr ""
+
+#: inc/customizer.php:166
+msgid "Lowercase"
+msgstr ""
+
+#: inc/customizer.php:176
+msgid "Show Theme Preloader"
+msgstr ""
+
+#: inc/customizer.php:188
+msgid "Preloader Type"
+msgstr ""
+
+#: inc/customizer.php:191
+msgid "Preloader 1"
+msgstr ""
+
+#: inc/customizer.php:192
+msgid "Preloader 2"
+msgstr ""
+
+#: inc/customizer.php:201
+msgid "Preloader Background Color"
+msgstr ""
+
+#: inc/customizer.php:211
+msgid "Preloader First Dot Color"
+msgstr ""
+
+#: inc/customizer.php:222
+msgid "Preloader Second Dot Color"
+msgstr ""
+
+#: inc/customizer.php:233
+msgid "Preloader Dot Color"
+msgstr ""
+
+#: inc/customizer.php:244
+msgid "Show Theme Scroll To Top"
+msgstr ""
+
+#: inc/customizer.php:256
+msgid "Scroll To Top Position"
+msgstr ""
+
+#: inc/customizer.php:259
+#: inc/customizer.php:855
+#: inc/customizer.php:871
+#: inc/customizer.php:926
+msgid "Right"
+msgstr ""
+
+#: inc/customizer.php:260
+#: inc/customizer.php:853
+#: inc/customizer.php:869
+#: inc/customizer.php:924
+msgid "Left"
+msgstr ""
+
+#: inc/customizer.php:261
+#: inc/customizer.php:854
+#: inc/customizer.php:870
+#: inc/customizer.php:925
+msgid "Center"
+msgstr ""
+
+#: inc/customizer.php:270
+msgid "Scroll Top Background Color"
+msgstr ""
+
+#: inc/customizer.php:280
+msgid "Scroll Top Color"
+msgstr ""
+
+#: inc/customizer.php:290
+msgid "Scroll Top Font Size"
+msgstr ""
+
+#: inc/customizer.php:291
+msgid "Put in px"
+msgstr ""
+
+#: inc/customizer.php:301
+msgid "Scroll Top Border Radius"
+msgstr ""
+
+#: inc/customizer.php:302
+msgid "Put in %"
+msgstr ""
+
+#: inc/customizer.php:315
+msgid "Product per row"
+msgstr ""
+
+#: inc/customizer.php:330
+msgid "Product per page"
+msgstr ""
+
+#: inc/customizer.php:341
+msgid "Hide Shop Page Sidebar"
+msgstr ""
+
+#: inc/customizer.php:353
+msgid "Woocommerce Shop Page Sidebar"
+msgstr ""
+
+#. Template Name of the theme
+#: inc/customizer.php:356
+#: inc/customizer.php:382
+msgid "Left Sidebar"
+msgstr ""
+
+#. Template Name of the theme
+#: inc/customizer.php:357
+#: inc/customizer.php:383
+msgid "Right Sidebar"
+msgstr ""
+
+#: inc/customizer.php:367
+msgid "Hide Single Product Page Sidebar"
+msgstr ""
+
+#: inc/customizer.php:379
+msgid "Woocommerce Single Product Page Sidebar"
+msgstr ""
+
+#: inc/customizer.php:389
+msgid "Header Option"
+msgstr ""
+
+#: inc/customizer.php:397
+msgid "Topbar Text"
+msgstr ""
+
+#: inc/customizer.php:408
+msgid "Show Header Sidebar Icon"
+msgstr ""
+
+#: inc/customizer.php:419
+msgid "Show Header Search Icon"
+msgstr ""
+
+#: inc/customizer.php:427
+msgid "Slider Settings"
+msgstr ""
+
+#: inc/customizer.php:435
+msgid "Enable Disable Slider"
+msgstr ""
+
+#: inc/customizer.php:447
+msgid "Slider Background Image "
+msgstr ""
+
+#: inc/customizer.php:457
+msgid "Show Image Opacity"
+msgstr ""
+
+#: inc/customizer.php:467
+msgid "Slider Image Opacity Color"
+msgstr ""
+
+#: inc/customizer.php:478
+msgid "Slider Image Opacity"
+msgstr ""
+
+#: inc/customizer.php:502
+msgid "Select Slide Page"
+msgstr ""
+
+#: inc/customizer.php:510
+msgid "About Us Option"
+msgstr ""
+
+#: inc/customizer.php:518
+msgid "Enable Disable About Us"
+msgstr ""
+
+#: inc/customizer.php:529
+msgid "About Us Heading"
+msgstr ""
+
+#: inc/customizer.php:540
+msgid "About Us Content"
+msgstr ""
+
+#: inc/customizer.php:554
+msgid "About Us Image "
+msgstr ""
+
+#: inc/customizer.php:564
+msgid "Tab Icon "
+msgstr ""
+
+#: inc/customizer.php:568
+msgid "Select font awesome icons <a target=\"_blank\" href=\"https://fontawesome.com/v5/search?m=free\">Click Here</a> for select icon. for eg:-fab fa-canadian-maple-leaf"
+msgstr ""
+
+#: inc/customizer.php:576
+msgid "Tab Heading "
+msgstr ""
+
+#: inc/customizer.php:587
+msgid "Tab Content "
+msgstr ""
+
+#: inc/customizer.php:596
+msgid "Post Settings"
+msgstr ""
+
+#: inc/customizer.php:606
+msgid "Enable Post Page Title"
+msgstr ""
+
+#: inc/customizer.php:608
+msgid "Check this box to enable title on post page."
+msgstr ""
+
+#: inc/customizer.php:617
+msgid "Enable Post Page Meta"
+msgstr ""
+
+#: inc/customizer.php:619
+msgid "Check this box to enable meta on post page."
+msgstr ""
+
+#: inc/customizer.php:628
+msgid "Enable Post Page Thumbnail"
+msgstr ""
+
+#: inc/customizer.php:630
+msgid "Check this box to enable thumbnail on post page."
+msgstr ""
+
+#: inc/customizer.php:639
+msgid "Enable Post Page Content"
+msgstr ""
+
+#: inc/customizer.php:641
+msgid "Check this box to enable content on post page."
+msgstr ""
+
+#: inc/customizer.php:649
+msgid "Post Page Excerpt Length"
+msgstr ""
+
+#: inc/customizer.php:665
+msgid "Post Page Excerpt Suffix"
+msgstr ""
+
+#: inc/customizer.php:667
+msgid "For Ex. [...], etc"
+msgstr ""
+
+#: inc/customizer.php:677
+msgid "No. of Posts per row"
+msgstr ""
+
+#: inc/customizer.php:679
+msgid "One"
+msgstr ""
+
+#: inc/customizer.php:680
+msgid "Two"
+msgstr ""
+
+#: inc/customizer.php:681
+msgid "Three"
+msgstr ""
+
+#: inc/customizer.php:691
+msgid "Enable Post Page Pagination"
+msgstr ""
+
+#: inc/customizer.php:693
+msgid "Check this box to enable pagination on post page."
+msgstr ""
+
+#: inc/customizer.php:703
+msgid "Post Pagination Type"
+msgstr ""
+
+#: inc/customizer.php:705
+msgid "Numeric"
+msgstr ""
+
+#: inc/customizer.php:706
+msgid "Older/Newer Posts"
+msgstr ""
+
+#: inc/customizer.php:717
+msgid "Post Page Sidebar Position"
+msgstr ""
+
+#: inc/customizer.php:719
+#: inc/customizer.php:788
+#: inc/customizer.php:809
+msgid "Right Side"
+msgstr ""
+
+#: inc/customizer.php:720
+#: inc/customizer.php:789
+#: inc/customizer.php:810
+msgid "Left Side"
+msgstr ""
+
+#: inc/customizer.php:731
+msgid "Single Post Page Image Border Radius"
+msgstr ""
+
+#: inc/customizer.php:747
+msgid "Single Post Page Image Box Shadow"
+msgstr ""
+
+#: inc/customizer.php:763
+msgid "Enable Single Post Page Content"
+msgstr ""
+
+#: inc/customizer.php:765
+#: inc/customizer.php:776
+msgid "Check this box to enable content on single post page."
+msgstr ""
+
+#: inc/customizer.php:774
+msgid "Enable Single Post Page Tag"
+msgstr ""
+
+#: inc/customizer.php:786
+msgid "Single Post Sidebar Position"
+msgstr ""
+
+#: inc/customizer.php:795
+msgid "Page Settings"
+msgstr ""
+
+#: inc/customizer.php:806
+msgid "Single Page Sidebar Position"
+msgstr ""
+
+#: inc/customizer.php:808
+msgid "No Sidebar"
+msgstr ""
+
+#: inc/customizer.php:816
+msgid "Footer"
+msgstr ""
+
+#: inc/customizer.php:824
+msgid "Footer Background Image"
+msgstr ""
+
+#: inc/customizer.php:835
+msgid "Footer Background Image Position"
+msgstr ""
+
+#: inc/customizer.php:837
+msgid "fixed"
+msgstr ""
+
+#: inc/customizer.php:838
+msgid "scroll"
+msgstr ""
+
+#: inc/customizer.php:850
+msgid "Footer Widget Heading Alignment"
+msgstr ""
+
+#: inc/customizer.php:866
+msgid "Footer Widget Content Alignment"
+msgstr ""
+
+#: inc/customizer.php:880
+msgid "Footer Background Color"
+msgstr ""
+
+#: inc/customizer.php:890
+msgid "Footer Content Color"
+msgstr ""
+
+#: inc/customizer.php:901
+msgid "Show / Hide Copyright"
+msgstr ""
+
+#: inc/customizer.php:909
+msgid "Replace the footer text"
+msgstr ""
+
+#: inc/customizer.php:921
+msgid "Copyright Content Alignment"
+msgstr ""
+
+#: inc/customizer.php:935
+msgid "Copyright Text Color"
+msgstr ""
+
+#: inc/customizer.php:947
+msgid "Customizer Options"
+msgstr ""
+
+#. translators: %s: post date
+#. translators: %s: post author
+#: inc/template-tags.php:27
+#: inc/template-tags.php:33
+msgid "<span class=\"screen-reader-text\">Posted on</span> %s"
+msgstr ""
+
+#. translators: %s: post title
+#: inc/template-tags.php:42
+msgid "Leave a Comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr ""
+
+#: inc/template-tags.php:141
+msgid "Pingback:"
+msgstr ""
+
+#: inc/template-tags.php:142
+#: inc/template-tags.php:162
+msgid "Edit"
+msgstr ""
+
+#: inc/template-tags.php:167
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: inc/tgm.php:8
+msgid "Woocommerce"
+msgstr ""
+
+#: inc/tgm.php:15
+msgid "Magnify – Suggestive Search"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Home Template"
+msgstr ""
+
+#: page-template/home-template.php:44
+msgid "Shop Now"
+msgstr ""
+
+#. translators: %s: search query.
+#: search.php:24
+msgid "Search Results for: %s"
+msgstr ""
+
+#: searchform.php:12
+msgctxt "placeholder"
+msgid "Search &hellip;"
+msgstr ""
+
+#: searchform.php:12
+msgctxt "label"
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:14
+msgctxt "submit button"
+msgid "Search"
+msgstr ""
+
+#: template-parts/content-audio.php:41
+#: template-parts/content-gallery.php:29
+#: template-parts/content-image.php:24
+#: template-parts/content-search.php:15
+#: template-parts/content-single.php:21
+#: template-parts/content-video.php:40
+#: template-parts/content.php:24
+msgid "BY"
+msgstr ""
+
+#: template-parts/content-audio.php:52
+#: template-parts/content-gallery.php:40
+#: template-parts/content-image.php:35
+#: template-parts/content-search.php:21
+#: template-parts/content-video.php:51
+#: template-parts/content.php:35
+msgid "Read More"
+msgstr ""
+
+#: template-parts/content-none.php:14
+msgid "Nothing Found"
+msgstr ""
+
+#. translators: 1: link to WP admin new post page.
+#: template-parts/content-none.php:24
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: template-parts/content-none.php:37
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: template-parts/content-none.php:44
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr ""
+
+#: template-parts/content-page.php:23
+#: template-parts/content-single.php:41
+msgid "Pages:"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: template-parts/content-page.php:35
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: template-parts/content-single.php:30
+msgid "Continue reading<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr ""
+
+#: template-parts/navigation/nav.php:14
+msgid "Top Menu"
+msgstr ""
+
+#: template-parts/topheader/mainheader.php:37
+msgid "shopping cart"
+msgstr ""
+
+#: template-parts/topheader/mainheader.php:43
+#: template-parts/topheader/mainheader.php:46
+msgid "My Account"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:26
+msgid "You must be logged in to checkout."
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:51
+msgid "Your order"
+msgstr ""
